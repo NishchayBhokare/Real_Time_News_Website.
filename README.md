@@ -1,70 +1,126 @@
-# Getting Started with Create React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# 📰 Real-Time News Website
 
-## Available Scripts
+A dynamic news website developed using **React.js and NewsAPI** that allows users to explore the latest news across multiple categories. The application integrates REST APIs to fetch news articles and implements infinite scrolling to provide a seamless browsing experience.
 
-In the project directory, you can run:
+This project was developed during my college years to gain hands-on experience in frontend development, REST API integration, and React.js.
 
-### `npm start`
+## 🚀 Key Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **Latest News Updates:** Fetches the latest news articles using NewsAPI.
+- **Infinite Scrolling:** Dynamically loads 20 news articles per batch as the user scrolls down.
+- **Category-Based Navigation:** Allows users to explore news across six different categories.
+- **Dynamic Content Rendering:** Displays news articles dynamically using React.js.
+- **REST API Integration:** Retrieves and processes news data from an external API.
+- **User-Friendly Interface:** Provides a simple and intuitive news browsing experience.
+- **Component-Based Architecture:** Utilizes reusable React components for better code maintainability.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 📚 News Categories
 
-### `npm test`
+The application provides news across the following categories:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| Category | Description |
+| --- | --- |
+| 💼 Business | Business and financial news |
+| 🎬 Entertainment | Movies, celebrities and entertainment news |
+| 🏥 Health | Healthcare and wellness updates |
+| 🔬 Science | Scientific discoveries and research |
+| 🏏 Sports | Latest sports news and updates |
+| 💻 Technology | Technology news and innovations |
 
-### `npm run build`
+## 🛠️ Technology Stack
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+| Technology | Purpose |
+| --- | --- |
+| React.js | Frontend development |
+| JavaScript | Application logic |
+| HTML5 | Web page structure |
+| CSS3 | Styling and layout |
+| NewsAPI | News data provider |
+| REST API | External data integration |
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## ⚙️ How It Works
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+1. The user opens the news website and selects a news category.
+2. The application sends an API request to NewsAPI.
+3. The API returns the latest available news articles for the selected category.
+4. React components dynamically render the received news articles.
+5. As the user scrolls down, the application fetches the next batch of 20 articles.
+6. Newly fetched articles are appended to the existing articles, providing a continuous browsing experience.
 
-### `npm run eject`
+## 📦 Installation and Setup
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Prerequisites
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- Node.js
+- npm
+- NewsAPI API Key
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Steps
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+1. Clone the repository:
 
-## Learn More
+   ```bash
+   git clone <repository-url>
+   ```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+2. Navigate to the project directory.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+3. Install the required dependencies:
 
-### Code Splitting
+   ```bash
+   npm install
+   ```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+4. Generate an API key from [NewsAPI](https://newsapi.org/).
 
-### Analyzing the Bundle Size
+5. Configure the API key in the application.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+6. Start the development server:
 
-### Making a Progressive Web App
+   ```bash
+   npm start
+   ```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+7. Open the application in your browser:
 
-### Advanced Configuration
+   ```text
+   http://localhost:3000
+   ```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+> Note: Do not commit your personal API key to GitHub.
 
-### Deployment
+## 🧠 Key Learnings
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Through this project, I gained practical experience in:
 
-### `npm run build` fails to minify
+- React.js and component-based architecture.
+- REST API integration and asynchronous programming.
+- State management in React.js.
+- Dynamic rendering of API responses.
+- Implementing infinite scrolling and API-based pagination.
+- Building reusable and maintainable frontend components.
+- Handling external data in web applications.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 🔮 Future Enhancements
+
+- Search functionality for news articles.
+- Dark mode support.
+- Bookmarking and saving favourite articles.
+- Country-based news filtering.
+- Improved loading and error-handling mechanisms.
+- Personalized news recommendations.
+
+## 👨‍💻 Author
+
+**Nishchay Bhokare**
+
+Software Developer passionate about web development, problem-solving, and building scalable applications.
+
+## 🙏 Acknowledgements
+
+- [React.js](https://react.dev/) – Frontend library.
+- [NewsAPI](https://newsapi.org/) – News data provider.
+
+
+⭐ If you find this project useful, consider giving this repository a star!
